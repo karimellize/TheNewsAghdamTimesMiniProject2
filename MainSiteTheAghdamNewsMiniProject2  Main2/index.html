@@ -1,0 +1,1831 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Aghdam Times — Breaking News & Global Coverage</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <script>
+
+  
+  const API_KEY = "81c101aadb614dbf950ca5cc215631d3";
+
+ 
+  fetch("https://newsapi.org/v2/everything?q=technology&apiKey=" + API_KEY)
+    .then(response => response.json())
+    .then(data => {
+      console.log(data);  
+    });
+
+</script>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- PRELOADER — ULTRA PREMIUM -->
+    <div id="preloader">
+        <!-- Animated background particles -->
+        <canvas id="preloaderCanvas"></canvas>
+        
+        <!-- Cinematic light rays -->
+        <div class="preloader-rays">
+            <div class="ray ray-1"></div>
+            <div class="ray ray-2"></div>
+            <div class="ray ray-3"></div>
+            <div class="ray ray-4"></div>
+            <div class="ray ray-5"></div>
+        </div>
+
+        <!-- Rotating ornamental ring -->
+        <div class="preloader-ornament">
+            <svg viewBox="0 0 200 200" class="ornament-svg">
+                <circle cx="100" cy="100" r="90" class="ornament-circle ornament-circle-1"/>
+                <circle cx="100" cy="100" r="80" class="ornament-circle ornament-circle-2"/>
+                <circle cx="100" cy="100" r="70" class="ornament-circle ornament-circle-3"/>
+            </svg>
+        </div>
+
+        <div class="preloader-inner">
+            <!-- Ultra Premium Emblem -->
+            <div class="preloader-emblem">
+                <div class="emblem-glow"></div>
+                <div class="emblem-glow emblem-glow-2"></div>
+                
+                <!-- Outer rotating decorative ring -->
+                <svg class="emblem-ring-outer" viewBox="0 0 240 240">
+                    <defs>
+                        <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#C41E3A" stop-opacity="0.6"/>
+                            <stop offset="50%" stop-color="#C9A84C" stop-opacity="0.8"/>
+                            <stop offset="100%" stop-color="#C41E3A" stop-opacity="0.6"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="120" cy="120" r="110" fill="none" stroke="url(#ringGrad)" stroke-width="0.5" stroke-dasharray="3 8" />
+                    <circle cx="120" cy="120" r="105" fill="none" stroke="url(#ringGrad)" stroke-width="0.3" stroke-dasharray="1 12" />
+                </svg>
+
+                <!-- Main emblem shield -->
+                <div class="emblem-shield">
+                    <div class="emblem-border-glow"></div>
+                    <svg class="emblem-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#C41E3A"/>
+                                <stop offset="100%" stop-color="#8B1528"/>
+                            </linearGradient>
+                            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#D4AF5A"/>
+                                <stop offset="50%" stop-color="#C9A84C"/>
+                                <stop offset="100%" stop-color="#B8943F"/>
+                            </linearGradient>
+                            <filter id="emblemShadow">
+                                <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#C41E3A" flood-opacity="0.3"/>
+                            </filter>
+                        </defs>
+                        
+                        <!-- Globe/World icon representing global news -->
+                        <circle cx="60" cy="52" r="22" fill="none" stroke="url(#shieldGrad)" stroke-width="1.8" filter="url(#emblemShadow)" class="emblem-globe"/>
+                        <ellipse cx="60" cy="52" rx="10" ry="22" fill="none" stroke="url(#shieldGrad)" stroke-width="0.8" class="emblem-globe-meridian"/>
+                        <line x1="38" y1="52" x2="82" y2="52" stroke="url(#shieldGrad)" stroke-width="0.8" class="emblem-globe-equator"/>
+                        <path d="M40 42 Q60 38 80 42" fill="none" stroke="url(#shieldGrad)" stroke-width="0.6" class="emblem-globe-tropic"/>
+                        <path d="M40 62 Q60 66 80 62" fill="none" stroke="url(#shieldGrad)" stroke-width="0.6" class="emblem-globe-tropic"/>
+                        
+                        <!-- Quill pen -->
+                        <g class="emblem-quill" filter="url(#emblemShadow)">
+                            <path d="M72 30 Q78 24 82 18 Q76 22 72 30Z" fill="url(#goldGrad)" opacity="0.9"/>
+                            <line x1="72" y1="30" x2="50" y2="78" stroke="url(#goldGrad)" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M50 78 L48 82 L52 80 Z" fill="url(#goldGrad)"/>
+                        </g>
+                        
+                        <!-- Laurel branches -->
+                        <g class="emblem-laurel-left" opacity="0.7">
+                            <path d="M28 75 Q22 65 26 55" fill="none" stroke="url(#goldGrad)" stroke-width="0.8"/>
+                            <ellipse cx="24" cy="58" rx="4" ry="2" fill="url(#goldGrad)" opacity="0.5" transform="rotate(-30 24 58)"/>
+                            <ellipse cx="23" cy="63" rx="4" ry="2" fill="url(#goldGrad)" opacity="0.5" transform="rotate(-20 23 63)"/>
+                            <ellipse cx="24" cy="68" rx="4" ry="2" fill="url(#goldGrad)" opacity="0.5" transform="rotate(-10 24 68)"/>
+                        </g>
+                        <g class="emblem-laurel-right" opacity="0.7">
+                            <path d="M92 75 Q98 65 94 55" fill="none" stroke="url(#goldGrad)" stroke-width="0.8"/>
+                            <ellipse cx="96" cy="58" rx="4" ry="2" fill="url(#goldGrad)" opacity="0.5" transform="rotate(30 96 58)"/>
+                            <ellipse cx="97" cy="63" rx="4" ry="2" fill="url(#goldGrad)" opacity="0.5" transform="rotate(20 97 63)"/>
+                            <ellipse cx="96" cy="68" rx="4" ry="2" fill="url(#goldGrad)" opacity="0.5" transform="rotate(10 96 68)"/>
+                        </g>
+
+                        <!-- Bottom banner -->
+                        <path d="M32 88 Q60 82 88 88 Q88 94 88 96 Q60 90 32 96 Q32 94 32 88Z" fill="url(#shieldGrad)" opacity="0.15" class="emblem-banner"/>
+                        <text x="60" y="94" text-anchor="middle" fill="url(#goldGrad)" font-family="'Playfair Display', serif" font-size="7" font-weight="600" letter-spacing="3" class="emblem-banner-text">NEWS</text>
+                        
+                        <!-- Star accent -->
+                        <polygon points="60,18 61.5,21 65,21.5 62.5,23.5 63,27 60,25.5 57,27 57.5,23.5 55,21.5 58.5,21" fill="url(#goldGrad)" class="emblem-star"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Animated title reveal -->
+            <div class="preloader-title-wrap">
+                <div class="preloader-line preloader-line-left"></div>
+                <div class="preloader-est">EST. 2024</div>
+                <div class="preloader-line preloader-line-right"></div>
+            </div>
+
+            <div class="preloader-text-reveal">
+                <span class="reveal-letter" style="--i:0">T</span>
+                <span class="reveal-letter" style="--i:1">H</span>
+                <span class="reveal-letter" style="--i:2">E</span>
+                <span class="reveal-spacer"></span>
+                <span class="reveal-letter" style="--i:3">A</span>
+                <span class="reveal-letter" style="--i:4">G</span>
+                <span class="reveal-letter" style="--i:5">H</span>
+                <span class="reveal-letter" style="--i:6">D</span>
+                <span class="reveal-letter" style="--i:7">A</span>
+                <span class="reveal-letter" style="--i:8">M</span>
+                <span class="reveal-spacer"></span>
+                <span class="reveal-letter" style="--i:9">T</span>
+                <span class="reveal-letter" style="--i:10">I</span>
+                <span class="reveal-letter" style="--i:11">M</span>
+                <span class="reveal-letter" style="--i:12">E</span>
+                <span class="reveal-letter" style="--i:13">S</span>
+            </div>
+
+            <div class="preloader-tagline">
+                <span class="tagline-word" style="--d:0">Truth</span>
+                <span class="tagline-diamond">◆</span>
+                <span class="tagline-word" style="--d:1">Integrity</span>
+                <span class="tagline-diamond">◆</span>
+                <span class="tagline-word" style="--d:2">Global Perspective</span>
+            </div>
+
+            <!-- Premium loading bar -->
+            <div class="preloader-progress">
+                <div class="preloader-progress-track">
+                    <div class="preloader-progress-fill"></div>
+                    <div class="preloader-progress-glow"></div>
+                </div>
+                <div class="preloader-progress-text">
+                    <span class="progress-label">Loading experience</span>
+                    <span class="progress-percent" id="preloaderPercent">0%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Corner decorations -->
+        <div class="preloader-corner preloader-corner-tl"></div>
+        <div class="preloader-corner preloader-corner-tr"></div>
+        <div class="preloader-corner preloader-corner-bl"></div>
+        <div class="preloader-corner preloader-corner-br"></div>
+    </div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- NAVIGATION — ULTRA PREMIUM ANIMATED HEADER -->
+    <header class="header" id="header">
+        <!-- Animated header background effects -->
+        <div class="header-bg-effects">
+            <div class="header-shimmer"></div>
+            <div class="header-particles">
+                <span class="h-particle" style="--x:10%;--delay:0s;--dur:8s"></span>
+                <span class="h-particle" style="--x:25%;--delay:1.2s;--dur:6s"></span>
+                <span class="h-particle" style="--x:40%;--delay:0.5s;--dur:9s"></span>
+                <span class="h-particle" style="--x:55%;--delay:2s;--dur:7s"></span>
+                <span class="h-particle" style="--x:70%;--delay:0.8s;--dur:10s"></span>
+                <span class="h-particle" style="--x:85%;--delay:1.5s;--dur:6.5s"></span>
+                <span class="h-particle" style="--x:95%;--delay:0.3s;--dur:8.5s"></span>
+            </div>
+        </div>
+
+        <!-- Top accent line with animated gradient -->
+        <div class="header-accent-line">
+            <div class="accent-line-glow"></div>
+        </div>
+
+        <div class="header-inner">
+            <!-- LEFT SIDE: Language Selector + Menu + Date -->
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <!-- Ultra Premium Language Selector v2 -->
+                <div class="lang-selector" id="langSelector">
+                    <button class="lang-selector-btn" id="langSelectorBtn">
+                        <div class="lang-btn-globe">
+                            <div class="lang-globe-ring"></div>
+                            <i class="fas fa-globe-europe"></i>
+                        </div>
+                        <span class="lang-current-code" id="langCurrentCode">AZ</span>
+                        <div class="lang-arrow-wrap">
+                            <svg class="lang-arrow-svg" viewBox="0 0 12 12" width="10" height="10">
+                                <path d="M2 4.5 L6 8.5 L10 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <!-- Decorative top shimmer -->
+                        <div class="lang-drop-shimmer"></div>
+                        <div class="lang-dropdown-header">
+                            <div class="lang-header-icon">
+                                <i class="fas fa-language"></i>
+                            </div>
+                            <span data-i18n="langSelectTitle">Dil Seçin</span>
+                            <div class="lang-header-line"></div>
+                        </div>
+                        <div class="lang-options">
+                            <div class="lang-option active" data-lang="az" style="--oi:0">
+                                <div class="lang-option-glow"></div>
+                                <div class="lang-option-flag">
+                                    <span class="lang-flag-text">AZ</span>
+                                    <div class="lang-flag-ring"></div>
+                                </div>
+                                <div class="lang-option-info">
+                                    <span class="lang-option-name">Azərbaycan dili</span>
+                                    <span class="lang-option-native">Azərbaycanca</span>
+                                </div>
+                                <div class="lang-check-wrap">
+                                    <svg class="lang-check-svg" viewBox="0 0 24 24" width="18" height="18">
+                                        <circle cx="12" cy="12" r="10" class="lang-check-circle"/>
+                                        <path d="M7 12.5 L10.5 16 L17 9" class="lang-check-path"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="lang-option" data-lang="tr" style="--oi:1">
+                                <div class="lang-option-glow"></div>
+                                <div class="lang-option-flag">
+                                    <span class="lang-flag-text">TR</span>
+                                    <div class="lang-flag-ring"></div>
+                                </div>
+                                <div class="lang-option-info">
+                                    <span class="lang-option-name">Türk dili</span>
+                                    <span class="lang-option-native">Türkçe</span>
+                                </div>
+                                <div class="lang-check-wrap">
+                                    <svg class="lang-check-svg" viewBox="0 0 24 24" width="18" height="18">
+                                        <circle cx="12" cy="12" r="10" class="lang-check-circle"/>
+                                        <path d="M7 12.5 L10.5 16 L17 9" class="lang-check-path"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="lang-option" data-lang="ru" style="--oi:2">
+                                <div class="lang-option-glow"></div>
+                                <div class="lang-option-flag">
+                                    <span class="lang-flag-text">RU</span>
+                                    <div class="lang-flag-ring"></div>
+                                </div>
+                                <div class="lang-option-info">
+                                    <span class="lang-option-name">Rus dili</span>
+                                    <span class="lang-option-native">Русский</span>
+                                </div>
+                                <div class="lang-check-wrap">
+                                    <svg class="lang-check-svg" viewBox="0 0 24 24" width="18" height="18">
+                                        <circle cx="12" cy="12" r="10" class="lang-check-circle"/>
+                                        <path d="M7 12.5 L10.5 16 L17 9" class="lang-check-path"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="lang-option" data-lang="en" style="--oi:3">
+                                <div class="lang-option-glow"></div>
+                                <div class="lang-option-flag">
+                                    <span class="lang-flag-text">EN</span>
+                                    <div class="lang-flag-ring"></div>
+                                </div>
+                                <div class="lang-option-info">
+                                    <span class="lang-option-name">İngilis dili</span>
+                                    <span class="lang-option-native">English</span>
+                                </div>
+                                <div class="lang-check-wrap">
+                                    <svg class="lang-check-svg" viewBox="0 0 24 24" width="18" height="18">
+                                        <circle cx="12" cy="12" r="10" class="lang-check-circle"/>
+                                        <path d="M7 12.5 L10.5 16 L17 9" class="lang-check-path"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Bottom decorative footer -->
+                        <div class="lang-dropdown-footer">
+                            <div class="lang-footer-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="header-datetime" id="headerDatetime">
+                    <div class="hdt-live-dot"></div>
+                    <div class="hdt-date-section">
+                        <span class="hdt-day" id="hdtDay"></span>
+                        <span class="hdt-month-year" id="hdtMonthYear"></span>
+                    </div>
+                    <div class="hdt-divider"></div>
+                    <div class="hdt-time-section">
+                        <span class="hdt-time" id="hdtTime"></span>
+                        <span class="hdt-weekday" id="hdtWeekday"></span>
+                    </div>
+                    <div class="hdt-progress-ring">
+                        <svg viewBox="0 0 36 36">
+                            <circle class="hdt-ring-bg" cx="18" cy="18" r="15.5"/>
+                            <circle class="hdt-ring-fill" id="hdtRingFill" cx="18" cy="18" r="15.5"/>
+                        </svg>
+                        <span class="hdt-seconds" id="hdtSeconds"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CENTER: Ultra-Premium Animated Logo -->
+            <a href="#" class="logo" onclick="location.reload()">
+                <div class="logo-ornament logo-ornament-left">
+                    <svg viewBox="0 0 60 20" class="logo-flourish"><path d="M55 10 Q45 2, 30 10 Q20 18, 5 10" fill="none" stroke="currentColor" stroke-width="0.8"/></svg>
+                </div>
+                <div class="logo-top">
+                    <span class="logo-top-star">★</span>
+                    <span>THE</span>
+                    <span class="logo-top-star">★</span>
+                </div>
+                <div class="logo-main" id="logoMain">
+                    <span class="logo-letter" style="--li:0">A</span>
+                    <span class="logo-letter" style="--li:1">G</span>
+                    <span class="logo-letter" style="--li:2">H</span>
+                    <span class="logo-letter" style="--li:3">D</span>
+                    <span class="logo-letter" style="--li:4">A</span>
+                    <span class="logo-letter" style="--li:5">M</span>
+                    <span class="logo-spacer"></span>
+                    <span class="logo-letter" style="--li:6">T</span>
+                    <span class="logo-letter" style="--li:7">I</span>
+                    <span class="logo-letter" style="--li:8">M</span>
+                    <span class="logo-letter" style="--li:9">E</span>
+                    <span class="logo-letter" style="--li:10">S</span>
+                </div>
+                <div class="logo-tagline" data-i18n="logoTagline">
+                    <span class="tagline-diamond">◆</span>
+                    Truth • Integrity • Global Perspective
+                    <span class="tagline-diamond">◆</span>
+                </div>
+                <div class="logo-ornament logo-ornament-right">
+                    <svg viewBox="0 0 60 20" class="logo-flourish"><path d="M5 10 Q15 2, 30 10 Q40 18, 55 10" fill="none" stroke="currentColor" stroke-width="0.8"/></svg>
+                </div>
+                <div class="logo-glow"></div>
+            </a>
+
+            <!-- RIGHT SIDE: Search + Theme + Bookmark + Notifications + Subscribe -->
+            <div class="header-right">
+                <button class="search-toggle" id="searchToggle" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <!-- Bookmark Panel Toggle -->
+                <div class="hdr-action-wrap" id="bookmarkWrap">
+                    <button class="hdr-action-btn" id="bookmarkToggle" aria-label="Bookmarks">
+                        <i class="far fa-bookmark"></i>
+                        <span class="hdr-action-badge" id="bookmarkBadge">0</span>
+                        <span class="hdr-action-ping"></span>
+                    </button>
+                    <div class="bookmark-panel" id="bookmarkPanel">
+                        <div class="bp-header">
+                            <div class="bp-header-left">
+                                <i class="fas fa-bookmark"></i>
+                                <span data-i18n="bpTitle">Saved Articles</span>
+                            </div>
+                            <button class="bp-clear-btn" id="bpClearAll" data-i18n="bpClearAll">Clear All</button>
+                        </div>
+                        <div class="bp-list" id="bpList">
+                            <div class="bp-empty" id="bpEmpty">
+                                <div class="bp-empty-icon"><i class="far fa-bookmark"></i></div>
+                                <p data-i18n="bpEmpty">No saved articles yet</p>
+                                <span data-i18n="bpEmptyHint">Click the bookmark icon on any article to save it here</span>
+                            </div>
+                        </div>
+                        <div class="bp-footer">
+                            <span class="bp-count"><span id="bpCount">0</span> <span data-i18n="bpArticles">articles</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notification Panel Toggle -->
+                <div class="hdr-action-wrap" id="notifWrap">
+                    <button class="hdr-action-btn" id="notifToggle" aria-label="Notifications">
+                        <i class="far fa-bell"></i>
+                        <span class="hdr-action-badge notif-badge" id="notifBadge">0</span>
+                        <span class="hdr-action-ping notif-ping"></span>
+                    </button>
+                    <div class="notif-panel" id="notifPanel">
+                        <div class="np-header">
+                            <div class="np-header-left">
+                                <i class="fas fa-bell"></i>
+                                <span data-i18n="npTitle">Notifications</span>
+                            </div>
+                            <button class="np-mark-read" id="npMarkRead" data-i18n="npMarkRead">Mark all read</button>
+                        </div>
+                        <div class="np-tabs">
+                            <button class="np-tab active" data-filter="all" data-i18n="npAll">All</button>
+                            <button class="np-tab" data-filter="breaking" data-i18n="npBreaking">Breaking</button>
+                            <button class="np-tab" data-filter="update" data-i18n="npUpdates">Updates</button>
+                        </div>
+                        <div class="np-list" id="npList"></div>
+                        <div class="np-footer">
+                            <span class="np-count"><span id="npCount">0</span> <span data-i18n="npNotifications">notifications</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-subscribe" id="subscribeBtn" data-i18n="subscribeBtn">Subscribe</button>
+            </div>
+        </div>
+
+        <!-- Category Navigation — Ultra Premium -->
+        <nav class="category-nav" id="categoryNav">
+            <div class="category-nav-track">
+                <div class="category-nav-inner">
+                    <div class="cat-indicator" id="catIndicator"></div>
+                    <button class="category-btn active" data-category="general">
+                        <span class="cat-icon-wrap"><i class="fas fa-globe"></i></span>
+                        <span class="cat-label" data-i18n="catGeneral">Top Stories</span>
+                        <span class="cat-pulse"></span>
+                    </button>
+                    <button class="category-btn" data-category="business">
+                        <span class="cat-icon-wrap"><i class="fas fa-chart-line"></i></span>
+                        <span class="cat-label" data-i18n="catBusiness">Business</span>
+                        <span class="cat-pulse"></span>
+                    </button>
+                    <button class="category-btn" data-category="technology">
+                        <span class="cat-icon-wrap"><i class="fas fa-microchip"></i></span>
+                        <span class="cat-label" data-i18n="catTech">Technology</span>
+                        <span class="cat-pulse"></span>
+                    </button>
+                    <button class="category-btn" data-category="science">
+                        <span class="cat-icon-wrap"><i class="fas fa-flask"></i></span>
+                        <span class="cat-label" data-i18n="catScience">Science</span>
+                        <span class="cat-pulse"></span>
+                    </button>
+                    <button class="category-btn" data-category="sports">
+                        <span class="cat-icon-wrap"><i class="fas fa-futbol"></i></span>
+                        <span class="cat-label" data-i18n="catSports">Sports</span>
+                        <span class="cat-pulse"></span>
+                    </button>
+                    <button class="category-btn" data-category="entertainment">
+                        <span class="cat-icon-wrap"><i class="fas fa-film"></i></span>
+                        <span class="cat-label" data-i18n="catEntertainment">Entertainment</span>
+                        <span class="cat-pulse"></span>
+                    </button>
+                    <button class="category-btn" data-category="health">
+                        <span class="cat-icon-wrap"><i class="fas fa-heartbeat"></i></span>
+                        <span class="cat-label" data-i18n="catHealth">Health</span>
+                        <span class="cat-pulse"></span>
+                    </button>
+                </div>
+            </div>
+            <div class="cat-nav-glow"></div>
+        </nav>
+    </header>
+
+    <!-- SEARCH OVERLAY — ULTRA PREMIUM -->
+    <div class="search-overlay" id="searchOverlay">
+        <canvas id="searchParticles"></canvas>
+        <div class="search-overlay-inner">
+            <button class="search-close" id="searchClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="search-logo-mini">THE AGHDAM TIMES</div>
+            <h2 class="search-title" data-i18n="searchTitle">Discover Stories</h2>
+            <p class="search-subtitle" data-i18n="searchSubtitle">Search across thousands of articles from around the world</p>
+            <div class="search-input-wrap">
+                <i class="fas fa-search search-input-icon"></i>
+                <input type="text" id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Search for news, topics, stories..." autocomplete="off">
+                <div class="search-shortcuts">
+                    <kbd>Ctrl</kbd><kbd>K</kbd>
+                </div>
+            </div>
+            <div class="search-suggestions" id="searchSuggestions">
+                <span class="search-tag" data-query="World"><i class="fas fa-globe"></i> World</span>
+                <span class="search-tag" data-query="Technology"><i class="fas fa-microchip"></i> Technology</span>
+                <span class="search-tag" data-query="Climate"><i class="fas fa-leaf"></i> Climate</span>
+                <span class="search-tag" data-query="AI"><i class="fas fa-robot"></i> AI</span>
+                <span class="search-tag" data-query="Economy"><i class="fas fa-chart-line"></i> Economy</span>
+                <span class="search-tag" data-query="Space"><i class="fas fa-rocket"></i> Space</span>
+                <span class="search-tag" data-query="Politics"><i class="fas fa-landmark"></i> Politics</span>
+                <span class="search-tag" data-query="Health"><i class="fas fa-heartbeat"></i> Health</span>
+                <span class="search-tag" data-query="Sports"><i class="fas fa-futbol"></i> Sports</span>
+                <span class="search-tag" data-query="Azerbaijan"><i class="fas fa-flag"></i> Azerbaijan</span>
+            </div>
+            <div class="search-results-count" id="searchResultsCount"></div>
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="mobile-menu-logo" data-i18n="mobileLogo">The Aghdam Times</div>
+            <button class="mobile-menu-close" id="mobileMenuClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="mobile-menu-nav">
+            <a href="#" class="mobile-nav-link active" data-category="general">
+                <i class="fas fa-globe"></i> <span data-i18n="catGeneral">Top Stories</span>
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="business">
+                <i class="fas fa-chart-line"></i> <span data-i18n="catBusiness">Business</span>
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="technology">
+                <i class="fas fa-microchip"></i> <span data-i18n="catTech">Technology</span>
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="science">
+                <i class="fas fa-flask"></i> <span data-i18n="catScience">Science</span>
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="sports">
+                <i class="fas fa-futbol"></i> <span data-i18n="catSports">Sports</span>
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="entertainment">
+                <i class="fas fa-film"></i> <span data-i18n="catEntertainment">Entertainment</span>
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="health">
+                <i class="fas fa-heartbeat"></i> <span data-i18n="catHealth">Health</span>
+            </a>
+        </nav>
+        <div class="mobile-menu-footer">
+            <div class="mobile-menu-socials">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/karimellize/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CURRENCY & MARKET TICKER -->
+    <div class="currency-ticker" id="currencyTicker">
+        <div class="currency-ticker-inner">
+            <!-- AZN Label -->
+            <div class="currency-label">
+                <div class="currency-flag">
+                    <svg viewBox="0 0 30 20" class="az-flag">
+                        <rect width="30" height="6.67" fill="#0092BC"/>
+                        <rect y="6.67" width="30" height="6.67" fill="#E4002B"/>
+                        <rect y="13.34" width="30" height="6.67" fill="#00AF66"/>
+                        <circle cx="15.5" cy="10" r="3" fill="#FFFFFF"/>
+                        <circle cx="16.5" cy="10" r="2.4" fill="#E4002B"/>
+                        <polygon points="18,8.5 18.3,9.4 19.2,9.4 18.5,10 18.7,10.9 18,10.3 17.3,10.9 17.5,10 16.8,9.4 17.7,9.4" fill="#FFFFFF" transform="scale(0.6) translate(13.5, 6)"/>
+                    </svg>
+                </div>
+                <span class="currency-label-text">AZN MARKETS</span>
+                <div class="currency-live-dot"></div>
+                <span class="currency-live-text">LIVE</span>
+            </div>
+
+            <!-- Scrolling currency items -->
+            <div class="currency-scroll-wrap">
+                <div class="currency-scroll" id="currencyScroll">
+                    <!-- Items injected by JS -->
+                </div>
+            </div>
+
+            <!-- Time & Controls -->
+            <div class="currency-controls">
+                <span class="currency-time" id="currencyTime"></span>
+                <button class="currency-expand-btn" id="currencyExpandBtn" aria-label="Expand currencies">
+                    <i class="fas fa-chart-bar"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Expanded panel -->
+        <div class="currency-panel" id="currencyPanel">
+            <div class="currency-panel-header">
+                <h3 class="currency-panel-title">
+                    <i class="fas fa-coins"></i> <span data-i18n="currencyTitle">Azərbaycan Manatı — Valyuta Məzənnələri</span>
+                </h3>
+                <span class="currency-panel-date" id="currencyPanelDate"></span>
+            </div>
+            <div class="currency-grid" id="currencyGrid">
+                <!-- Cards injected by JS -->
+            </div>
+            <div class="currency-panel-footer">
+                <span class="currency-source" data-i18n="currencySource">Məlumat mənbəyi: Azərbaycan Mərkəzi Bankı</span>
+                <span class="currency-updated" id="currencyUpdated" data-i18n="currencyUpdated">Son yenilənmə: --:--</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- BREAKING NEWS TICKER -->
+    <div class="breaking-ticker" id="breakingTicker">
+        <div class="ticker-label">
+            <span class="ticker-label-pulse"></span>
+            <i class="fas fa-bolt"></i>
+            <span data-i18n="breakingLabel">BREAKING</span>
+        </div>
+        <div class="ticker-divider"></div>
+        <div class="ticker-wrap">
+            <div class="ticker-content" id="tickerContent"></div>
+        </div>
+        <div class="ticker-controls">
+            <button class="ticker-btn ticker-btn-prev" id="tickerPrev" aria-label="Previous">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="ticker-btn ticker-btn-next" id="tickerNext" aria-label="Next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="heroSection">
+            <div class="hero-grid">
+                <article class="hero-main" id="heroMain">
+                    <div class="hero-main-skeleton skeleton-animate"></div>
+                </article>
+                <div class="hero-side">
+                    <article class="hero-side-card" id="heroSide1">
+                        <div class="hero-side-skeleton skeleton-animate"></div>
+                    </article>
+                    <article class="hero-side-card" id="heroSide2">
+                        <div class="hero-side-skeleton skeleton-animate"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             WEATHER DASHBOARD — ULTRA PREMIUM
+             ═══════════════════════════════════════════ -->
+        <section class="wx-dashboard wx-collapsed" id="wxDashboard">
+
+            <!-- Toggle Bar -->
+            <button class="wx-toggle" id="wxToggleBtn" type="button" aria-expanded="false" aria-controls="wxInner">
+                <!-- Animated border glow -->
+                <div class="wx-toggle__glow" aria-hidden="true"></div>
+                <div class="wx-toggle__body">
+                    <!-- Left: Animated weather icon + info -->
+                    <div class="wx-toggle__left">
+                        <div class="wx-toggle__orb">
+                            <div class="wx-toggle__orb-ring"></div>
+                            <div class="wx-toggle__orb-ring wx-toggle__orb-ring--2"></div>
+                            <span class="wx-toggle__emoji" id="wxToggleEmoji">🌤️</span>
+                        </div>
+                        <div class="wx-toggle__info">
+                            <span class="wx-toggle__title" data-i18n="weatherTitle">Hava Durumu</span>
+                            <span class="wx-toggle__city" id="wxToggleMini">Bakı • Yüklənir...</span>
+                        </div>
+                    </div>
+                    <!-- Center: Live stats (visible when collapsed) -->
+                    <div class="wx-toggle__stats" id="wxToggleStats">
+                        <div class="wx-toggle__pill"><i class="fas fa-droplet"></i><span id="wxToggleHum">--%</span></div>
+                        <div class="wx-toggle__pill"><i class="fas fa-wind"></i><span id="wxToggleWind">-- km/s</span></div>
+                        <div class="wx-toggle__pill"><i class="fas fa-eye"></i><span id="wxToggleVis">-- km</span></div>
+                    </div>
+                    <!-- Right: Temperature + animated arrow -->
+                    <div class="wx-toggle__right">
+                        <div class="wx-toggle__temp" id="wxToggleMiniTemp">--°</div>
+                        <div class="wx-toggle__chevron">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </button>
+
+            <!-- Expandable Panel -->
+            <div class="wx-panel" id="wxInner">
+                <div class="wx-panel__content">
+                <!-- Animated background -->
+                <div class="wx-bg" aria-hidden="true">
+                    <div class="wx-bg-gradient"></div>
+                    <div class="wx-bg-clouds">
+                        <div class="wx-cloud wx-cloud-1"></div>
+                        <div class="wx-cloud wx-cloud-2"></div>
+                        <div class="wx-cloud wx-cloud-3"></div>
+                    </div>
+                    <div class="wx-bg-stars" id="wxStars"></div>
+                </div>
+
+                <!-- Top bar -->
+                <div class="wx-topbar">
+                    <div class="wx-topbar-left">
+                        <div class="wx-badge">
+                            <i class="fas fa-cloud-sun-rain"></i>
+                            <span data-i18n="weatherTitle">Hava Durumu</span>
+                        </div>
+                        <div class="wx-live-dot"></div>
+                        <span class="wx-live-text" data-i18n="weatherLive">CANLI</span>
+                    </div>
+                    <div class="wx-topbar-right">
+                        <button class="wx-unit-toggle" id="wxUnitToggle" aria-label="Toggle unit">
+                            <span class="wx-unit-c wx-unit--active">°C</span>
+                            <span class="wx-unit-sep">/</span>
+                            <span class="wx-unit-f">°F</span>
+                        </button>
+                        <button class="wx-refresh-btn" id="wxRefresh" aria-label="Refresh">
+                            <i class="fas fa-sync-alt"></i>
+                        </button>
+                        <div class="wx-city-selector" id="wxCitySelector">
+                            <button class="wx-city-btn" id="wxCityBtn">
+                                <i class="fas fa-location-dot"></i>
+                                <span id="wxCityName">Bakı</span>
+                                <i class="fas fa-chevron-down wx-city-arrow"></i>
+                            </button>
+                            <div class="wx-city-dropdown" id="wxCityDropdown">
+                                <input type="text" class="wx-city-search" id="wxCitySearch" placeholder="Şəhər axtar..." data-i18n-placeholder="weatherCitySearch">
+                                <div class="wx-city-list" id="wxCityList"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main weather grid -->
+                <div class="wx-grid">
+                    <!-- LEFT: Current weather hero -->
+                    <div class="wx-hero" id="wxHero">
+                        <div class="wx-hero-loading">
+                            <div class="wx-spinner"></div>
+                            <span data-i18n="weatherLoading">Yüklənir...</span>
+                        </div>
+                    </div>
+
+                    <!-- CENTER: Details cards -->
+                    <div class="wx-details" id="wxDetails">
+                        <div class="wx-detail-card wx-detail-card--humidity">
+                            <div class="wx-detail-ring" id="wxHumidityRing">
+                                <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" class="wx-ring-bg"/><circle cx="50" cy="50" r="42" class="wx-ring-fill" id="wxHumidityFill"/></svg>
+                                <div class="wx-ring-val" id="wxHumidity">--%</div>
+                            </div>
+                            <div class="wx-detail-label"><i class="fas fa-droplet"></i> <span data-i18n="weatherHumidity">Rütubət</span></div>
+                        </div>
+                        <div class="wx-detail-card wx-detail-card--wind">
+                            <div class="wx-wind-compass" id="wxWindCompass">
+                                <div class="wx-compass-ring">
+                                    <span class="wx-compass-n">N</span>
+                                    <span class="wx-compass-e">E</span>
+                                    <span class="wx-compass-s">S</span>
+                                    <span class="wx-compass-w">W</span>
+                                </div>
+                                <div class="wx-compass-needle" id="wxWindNeedle"></div>
+                                <div class="wx-compass-center" id="wxWindSpeed">-- km/s</div>
+                            </div>
+                            <div class="wx-detail-label"><i class="fas fa-wind"></i> <span data-i18n="weatherWind">Külək</span></div>
+                        </div>
+                        <div class="wx-detail-card wx-detail-card--uv">
+                            <div class="wx-uv-gauge">
+                                <div class="wx-uv-bar">
+                                    <div class="wx-uv-fill" id="wxUvFill"></div>
+                                    <div class="wx-uv-marker" id="wxUvMarker"></div>
+                                </div>
+                                <div class="wx-uv-val" id="wxUvVal">--</div>
+                                <div class="wx-uv-level" id="wxUvLevel">--</div>
+                            </div>
+                            <div class="wx-detail-label"><i class="fas fa-sun"></i> <span data-i18n="weatherUV">UV İndeks</span></div>
+                        </div>
+                        <div class="wx-detail-card wx-detail-card--pressure">
+                            <div class="wx-pressure-dial">
+                                <svg viewBox="0 0 100 100" class="wx-dial-svg">
+                                    <path d="M 15 75 A 42 42 0 1 1 85 75" class="wx-dial-bg"/>
+                                    <path d="M 15 75 A 42 42 0 1 1 85 75" class="wx-dial-fill" id="wxPressureFill"/>
+                                </svg>
+                                <div class="wx-dial-val" id="wxPressure">-- hPa</div>
+                            </div>
+                            <div class="wx-detail-label"><i class="fas fa-gauge-high"></i> <span data-i18n="weatherPressure">Təzyiq</span></div>
+                        </div>
+                        <div class="wx-detail-card wx-detail-card--visibility">
+                            <div class="wx-vis-icon"><i class="fas fa-eye"></i></div>
+                            <div class="wx-vis-val" id="wxVisibility">-- km</div>
+                            <div class="wx-detail-label" data-i18n="weatherVisibility">Görünürlük</div>
+                        </div>
+                        <div class="wx-detail-card wx-detail-card--feelslike">
+                            <div class="wx-feels-icon"><i class="fas fa-temperature-half"></i></div>
+                            <div class="wx-feels-val" id="wxFeelsLike">--°</div>
+                            <div class="wx-detail-label" data-i18n="weatherFeelsLike">Hiss olunan</div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT: Sun & Moon -->
+                    <div class="wx-astro" id="wxAstro">
+                        <div class="wx-sun-card">
+                            <div class="wx-sun-arc">
+                                <svg viewBox="0 0 200 110" class="wx-arc-svg">
+                                    <path d="M 10 100 Q 100 -10 190 100" class="wx-arc-path"/>
+                                    <circle r="8" class="wx-sun-dot" id="wxSunDot"/>
+                                </svg>
+                                <div class="wx-horizon"></div>
+                            </div>
+                            <div class="wx-sun-times">
+                                <div class="wx-sun-time">
+                                    <i class="fas fa-sunrise"></i>
+                                    <span id="wxSunrise">--:--</span>
+                                </div>
+                                <div class="wx-sun-time">
+                                    <i class="fas fa-sunset"></i>
+                                    <span id="wxSunset">--:--</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="wx-air-quality" id="wxAirQuality">
+                            <div class="wx-aqi-header">
+                                <i class="fas fa-lungs"></i>
+                                <span data-i18n="weatherAirQuality">Hava Keyfiyyəti</span>
+                            </div>
+                            <div class="wx-aqi-gauge">
+                                <div class="wx-aqi-bar">
+                                    <div class="wx-aqi-fill" id="wxAqiFill"></div>
+                                </div>
+                                <div class="wx-aqi-val" id="wxAqiVal">--</div>
+                                <div class="wx-aqi-label" id="wxAqiLabel">--</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hourly forecast strip -->
+                <div class="wx-hourly-wrap">
+                    <h4 class="wx-section-title"><i class="fas fa-clock"></i> <span data-i18n="weatherHourly">Saatlıq Proqnoz</span></h4>
+                    <div class="wx-hourly" id="wxHourly">
+                        <div class="wx-hourly-scroll" id="wxHourlyScroll"></div>
+                    </div>
+                </div>
+
+                <!-- 7-day forecast -->
+                <div class="wx-weekly-wrap">
+                    <h4 class="wx-section-title"><i class="fas fa-calendar-week"></i> <span data-i18n="weatherWeekly">7 Günlük Proqnoz</span></h4>
+                    <div class="wx-weekly" id="wxWeekly"></div>
+                </div>
+
+                <!-- Footer -->
+                <div class="wx-footer">
+                    <span class="wx-source">
+                        <i class="fas fa-database"></i> OpenWeatherMap API
+                    </span>
+                    <span class="wx-updated" id="wxUpdated">Son yenilənmə: --:--</span>
+                </div>
+                </div><!-- /.wx-panel__content -->
+            </div><!-- /.wx-panel -->
+        </section>
+
+        <!-- LIVE STATS BANNER -->
+        <section class="stats-banner">
+            <div class="stats-inner">
+                <div class="stat-item">
+                    <div class="stat-number" id="statReaders">0</div>
+                    <div class="stat-label" data-i18n="statReaders">Active Readers</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" id="statArticles">0</div>
+                    <div class="stat-label" data-i18n="statArticles">Articles Today</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" id="statCountries">0</div>
+                    <div class="stat-label" data-i18n="statCountries">Countries</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number" id="statSources">0</div>
+                    <div class="stat-label" data-i18n="statSources">Sources</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ CODE ACADEMY AD BANNER ═══ -->
+        <section class="ca-ad-banner" id="caAdBanner">
+            <div class="ca-ad-inner">
+                <!-- Animated background elements -->
+                <div class="ca-ad-bg-grid"></div>
+                <div class="ca-ad-bg-orb ca-ad-bg-orb-1"></div>
+                <div class="ca-ad-bg-orb ca-ad-bg-orb-2"></div>
+                <div class="ca-ad-bg-orb ca-ad-bg-orb-3"></div>
+                <div class="ca-ad-particles" id="caAdParticles"></div>
+
+                <!-- Sponsor tiny label -->
+                <div class="ca-ad-sponsor">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>Sponsorlu Reklam</span>
+                </div>
+
+                <!-- Left content -->
+                <div class="ca-ad-content">
+                    <!-- Logo + Badge -->
+                    <div class="ca-ad-logo-row">
+                        <div class="ca-ad-logo">
+                            <div class="ca-ad-logo-icon">
+                                <span class="ca-ad-logo-bracket">&lt;</span>
+                                <span class="ca-ad-logo-slash">/</span>
+                                <span class="ca-ad-logo-bracket">&gt;</span>
+                            </div>
+                            <div class="ca-ad-logo-text">
+                                <span class="ca-ad-logo-name">Code Academy</span>
+                                <span class="ca-ad-logo-tagline">Gələcəyə kod yaz</span>
+                            </div>
+                        </div>
+                        <div class="ca-ad-badge">
+                            <i class="fas fa-trophy"></i>
+                            <span>No.1 IT Təhsil</span>
+                        </div>
+                    </div>
+
+                    <!-- Headline -->
+                    <h3 class="ca-ad-headline">
+                        <span class="ca-ad-headline-line1">Texnologiya karyerana</span>
+                        <span class="ca-ad-headline-line2">
+                            <span class="ca-ad-headline-accent" id="caAdTyping">Proqramlaşdırma</span>
+                            <span class="ca-ad-cursor">|</span>
+                        </span>
+                        <span class="ca-ad-headline-line3">ilə başla!</span>
+                    </h3>
+
+                    <!-- Stats row -->
+                    <div class="ca-ad-stats">
+                        <div class="ca-ad-stat">
+                            <span class="ca-ad-stat-num">10,000<span class="ca-ad-stat-plus">+</span></span>
+                            <span class="ca-ad-stat-label">Tələbə</span>
+                        </div>
+                        <div class="ca-ad-stat-sep"></div>
+                        <div class="ca-ad-stat">
+                            <span class="ca-ad-stat-num">82<span class="ca-ad-stat-pct">%</span></span>
+                            <span class="ca-ad-stat-label">Məşğulluq</span>
+                        </div>
+                        <div class="ca-ad-stat-sep"></div>
+                        <div class="ca-ad-stat">
+                            <span class="ca-ad-stat-num">110<span class="ca-ad-stat-plus">+</span></span>
+                            <span class="ca-ad-stat-label">Müəllim</span>
+                        </div>
+                        <div class="ca-ad-stat-sep"></div>
+                        <div class="ca-ad-stat">
+                            <span class="ca-ad-stat-num">4.9<i class="fas fa-star ca-ad-stat-star"></i></span>
+                            <span class="ca-ad-stat-label">Google</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA -->
+                    <div class="ca-ad-cta-row">
+                        <a href="https://code.edu.az/" target="_blank" rel="noopener" class="ca-ad-cta-btn" id="caAdCtaBtn">
+                            <span class="ca-ad-cta-text">Pulsuz Məsləhət Al</span>
+                            <span class="ca-ad-cta-icon"><i class="fas fa-arrow-right"></i></span>
+                            <span class="ca-ad-cta-shine"></span>
+                        </a>
+                        <a href="https://code.edu.az/" target="_blank" rel="noopener" class="ca-ad-cta-link">
+                            <span>code.edu.az</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right - Course cards -->
+                <div class="ca-ad-courses">
+                    <div class="ca-ad-course" style="--delay: 0">
+                        <div class="ca-ad-course-icon" style="--c1: #6366F1; --c2: #818CF8"><i class="fas fa-code"></i></div>
+                        <div class="ca-ad-course-info">
+                            <span class="ca-ad-course-name">Proqramlaşdırma</span>
+                            <span class="ca-ad-course-desc">AI dəstəkli tədris</span>
+                        </div>
+                        <i class="fas fa-chevron-right ca-ad-course-arrow"></i>
+                    </div>
+                    <div class="ca-ad-course" style="--delay: 1">
+                        <div class="ca-ad-course-icon" style="--c1: #EC4899; --c2: #F472B6"><i class="fas fa-palette"></i></div>
+                        <div class="ca-ad-course-info">
+                            <span class="ca-ad-course-name">UX/UI Dizayn</span>
+                            <span class="ca-ad-course-desc">Kreativ portfel</span>
+                        </div>
+                        <i class="fas fa-chevron-right ca-ad-course-arrow"></i>
+                    </div>
+                    <div class="ca-ad-course" style="--delay: 2">
+                        <div class="ca-ad-course-icon" style="--c1: #10B981; --c2: #34D399"><i class="fas fa-chart-line"></i></div>
+                        <div class="ca-ad-course-info">
+                            <span class="ca-ad-course-name">Data Analitika</span>
+                            <span class="ca-ad-course-desc">Datanı qərara çevir</span>
+                        </div>
+                        <i class="fas fa-chevron-right ca-ad-course-arrow"></i>
+                    </div>
+                    <div class="ca-ad-course" style="--delay: 3">
+                        <div class="ca-ad-course-icon" style="--c1: #F59E0B; --c2: #FBBF24"><i class="fas fa-shield-halved"></i></div>
+                        <div class="ca-ad-course-info">
+                            <span class="ca-ad-course-name">Kibertəhlükəsizlik</span>
+                            <span class="ca-ad-course-desc">Beynəlxalq sertifikat</span>
+                        </div>
+                        <i class="fas fa-chevron-right ca-ad-course-arrow"></i>
+                    </div>
+                    <div class="ca-ad-course" style="--delay: 4">
+                        <div class="ca-ad-course-icon" style="--c1: #EF4444; --c2: #F87171"><i class="fas fa-bullhorn"></i></div>
+                        <div class="ca-ad-course-info">
+                            <span class="ca-ad-course-name">Digital Marketing</span>
+                            <span class="ca-ad-course-desc">DMI sertifikasiya</span>
+                        </div>
+                        <i class="fas fa-chevron-right ca-ad-course-arrow"></i>
+                    </div>
+                </div>
+
+                <!-- Partners ribbon -->
+                <div class="ca-ad-partners">
+                    <span class="ca-ad-partners-label">Akademik Partnyorlar:</span>
+                    <div class="ca-ad-partners-logos">
+                        <span class="ca-ad-partner"><i class="fab fa-microsoft"></i> Microsoft</span>
+                        <span class="ca-ad-partner-dot"></span>
+                        <span class="ca-ad-partner"><i class="fab fa-github"></i> GitHub</span>
+                        <span class="ca-ad-partner-dot"></span>
+                        <span class="ca-ad-partner"><i class="fas fa-hat-cowboy"></i> Red Hat</span>
+                        <span class="ca-ad-partner-dot"></span>
+                        <span class="ca-ad-partner"><i class="fab fa-autodesk"></i> Autodesk</span>
+                        <span class="ca-ad-partner-dot"></span>
+                        <span class="ca-ad-partner"><i class="fas fa-certificate"></i> CompTIA</span>
+                    </div>
+                </div>
+
+                <!-- Close btn -->
+                <button class="ca-ad-close" id="caAdClose" aria-label="Reklami bağla">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- ═══ AVTO HISSELER AD BANNER ═══ -->
+        <section class="ah-ad-banner" id="ahAdBanner">
+            <div class="ah-ad-inner">
+                <!-- Animated background -->
+                <div class="ah-ad-bg-metal"></div>
+                <div class="ah-ad-bg-sparks" id="ahAdSparks"></div>
+                <div class="ah-ad-bg-lines"></div>
+                <div class="ah-ad-glow-orb ah-ad-glow-1"></div>
+                <div class="ah-ad-glow-orb ah-ad-glow-2"></div>
+
+                <!-- Sponsor label -->
+                <div class="ah-ad-sponsor">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>Sponsorlu Reklam</span>
+                </div>
+
+                <!-- Main layout -->
+                <div class="ah-ad-left">
+                    <!-- Logo -->
+                    <div class="ah-ad-logo-area">
+                        <div class="ah-ad-logo">
+                            <div class="ah-ad-logo-icon">
+                                <i class="fas fa-gear ah-ad-gear-1"></i>
+                                <i class="fas fa-gear ah-ad-gear-2"></i>
+                            </div>
+                            <div class="ah-ad-logo-text">
+                                <span class="ah-ad-logo-name">Avto-Hissələr<span class="ah-ad-logo-dot">.az</span></span>
+                                <span class="ah-ad-logo-sub">Ehtiyat hissələri bazarı</span>
+                            </div>
+                        </div>
+                        <div class="ah-ad-trust-badges">
+                            <span class="ah-ad-trust"><i class="fas fa-shield-alt"></i> Etibarlı</span>
+                            <span class="ah-ad-trust"><i class="fas fa-bolt"></i> Sürətli</span>
+                        </div>
+                    </div>
+
+                    <!-- Headline -->
+                    <div class="ah-ad-headline">
+                        <span class="ah-ad-headline-top">Avtomobiliniz üçün lazım olan</span>
+                        <div class="ah-ad-headline-main">
+                            <span class="ah-ad-headline-big">Hər Bir Detal</span>
+                            <span class="ah-ad-headline-highlight" id="ahAdRotate">Bir Klikdə!</span>
+                        </div>
+                        <p class="ah-ad-desc">Yeni və işlənmiş ehtiyat hissələri, aksesuarlar, təkərlər, disklər — hamısı bir platformada. Pulsuz elan yerləşdir, sürətlə tap!</p>
+                    </div>
+
+                    <!-- Feature chips -->
+                    <div class="ah-ad-features">
+                        <div class="ah-ad-feat">
+                            <div class="ah-ad-feat-icon"><i class="fas fa-tags"></i></div>
+                            <span>Pulsuz Elan</span>
+                        </div>
+                        <div class="ah-ad-feat">
+                            <div class="ah-ad-feat-icon"><i class="fas fa-store"></i></div>
+                            <span>Mağazalar</span>
+                        </div>
+                        <div class="ah-ad-feat">
+                            <div class="ah-ad-feat-icon"><i class="fas fa-wrench"></i></div>
+                            <span>Avtoservislər</span>
+                        </div>
+                        <div class="ah-ad-feat">
+                            <div class="ah-ad-feat-icon"><i class="fas fa-barcode"></i></div>
+                            <span>Detal Nömrəsi</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA -->
+                    <div class="ah-ad-cta-area">
+                        <a href="https://avto-hisseler.az/" target="_blank" rel="noopener" class="ah-ad-cta-primary">
+                            <i class="fas fa-search"></i>
+                            <span>Detal Axtar</span>
+                            <span class="ah-ad-cta-glow"></span>
+                        </a>
+                        <a href="https://avto-hisseler.az/products/create" target="_blank" rel="noopener" class="ah-ad-cta-secondary">
+                            <i class="fas fa-plus-circle"></i>
+                            <span>Elan Yerləşdir</span>
+                        </a>
+                        <a href="https://avto-hisseler.az/" target="_blank" rel="noopener" class="ah-ad-cta-url">
+                            avto-hisseler.az <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right — Car brands & categories -->
+                <div class="ah-ad-right">
+                    <!-- Animated car silhouette -->
+                    <div class="ah-ad-car-visual">
+                        <svg class="ah-ad-car-svg" viewBox="0 0 280 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Car body -->
+                            <path class="ah-ad-car-body" d="M25 75 L45 75 L55 55 L85 35 L195 35 L225 55 L245 75 L255 75 L255 85 L25 85 Z" stroke="#FB923C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- Windows -->
+                            <path class="ah-ad-car-window" d="M60 55 L85 38 L140 38 L140 55 Z" stroke="rgba(251,146,60,0.5)" stroke-width="1" fill="rgba(251,146,60,0.05)"/>
+                            <path class="ah-ad-car-window" d="M145 38 L195 38 L218 55 L145 55 Z" stroke="rgba(251,146,60,0.5)" stroke-width="1" fill="rgba(251,146,60,0.05)"/>
+                            <!-- Door lines -->
+                            <line class="ah-ad-car-line" x1="140" y1="38" x2="140" y2="75" stroke="rgba(251,146,60,0.3)" stroke-width="1"/>
+                            <!-- Wheels -->
+                            <g class="ah-ad-wheel-group" style="transform-origin: 70px 85px;">
+                                <circle cx="70" cy="85" r="16" stroke="#FB923C" stroke-width="2.5" fill="rgba(251,146,60,0.08)"/>
+                                <circle cx="70" cy="85" r="6" stroke="rgba(251,146,60,0.6)" stroke-width="1.5" fill="none"/>
+                                <line x1="70" y1="69" x2="70" y2="75" stroke="rgba(251,146,60,0.4)" stroke-width="1"/>
+                                <line x1="70" y1="95" x2="70" y2="101" stroke="rgba(251,146,60,0.4)" stroke-width="1"/>
+                                <line x1="54" y1="85" x2="60" y2="85" stroke="rgba(251,146,60,0.4)" stroke-width="1"/>
+                                <line x1="80" y1="85" x2="86" y2="85" stroke="rgba(251,146,60,0.4)" stroke-width="1"/>
+                            </g>
+                            <g class="ah-ad-wheel-group" style="transform-origin: 210px 85px;">
+                                <circle cx="210" cy="85" r="16" stroke="#FB923C" stroke-width="2.5" fill="rgba(251,146,60,0.08)"/>
+                                <circle cx="210" cy="85" r="6" stroke="rgba(251,146,60,0.6)" stroke-width="1.5" fill="none"/>
+                                <line x1="210" y1="69" x2="210" y2="75" stroke="rgba(251,146,60,0.4)" stroke-width="1"/>
+                                <line x1="210" y1="95" x2="210" y2="101" stroke="rgba(251,146,60,0.4)" stroke-width="1"/>
+                                <line x1="194" y1="85" x2="200" y2="85" stroke="rgba(251,146,60,0.4)" stroke-width="1"/>
+                                <line x1="220" y1="85" x2="226" y2="85" stroke="rgba(251,146,60,0.4)" stroke-width="1"/>
+                            </g>
+                            <!-- Headlight -->
+                            <ellipse cx="248" cy="70" rx="4" ry="6" fill="rgba(251,191,36,0.6)"/>
+                            <!-- Taillight -->
+                            <ellipse cx="32" cy="70" rx="3" ry="5" fill="rgba(239,68,68,0.5)"/>
+                        </svg>
+                    </div>
+
+                    <!-- Brand tags -->
+                    <div class="ah-ad-brands">
+                        <span class="ah-ad-brand" style="--bd: 0">Mercedes-Benz</span>
+                        <span class="ah-ad-brand" style="--bd: 1">BMW</span>
+                        <span class="ah-ad-brand" style="--bd: 2">Toyota</span>
+                        <span class="ah-ad-brand" style="--bd: 3">Hyundai</span>
+                        <span class="ah-ad-brand" style="--bd: 4">Kia</span>
+                        <span class="ah-ad-brand" style="--bd: 5">BYD</span>
+                        <span class="ah-ad-brand" style="--bd: 6">Opel</span>
+                        <span class="ah-ad-brand" style="--bd: 7">Nissan</span>
+                        <span class="ah-ad-brand ah-ad-brand-more" style="--bd: 8">+100</span>
+                    </div>
+
+                    <!-- Categories mini -->
+                    <div class="ah-ad-cats">
+                        <div class="ah-ad-cat" style="--cd: 0">
+                            <i class="fas fa-cog"></i>
+                            <span>Mator</span>
+                        </div>
+                        <div class="ah-ad-cat" style="--cd: 1">
+                            <i class="fas fa-car"></i>
+                            <span>Kuzov</span>
+                        </div>
+                        <div class="ah-ad-cat" style="--cd: 2">
+                            <i class="fas fa-circle"></i>
+                            <span>Təkər</span>
+                        </div>
+                        <div class="ah-ad-cat" style="--cd: 3">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Fara</span>
+                        </div>
+                        <div class="ah-ad-cat" style="--cd: 4">
+                            <i class="fas fa-cogs"></i>
+                            <span>Digər</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom social bar -->
+                <div class="ah-ad-social-bar">
+                    <span class="ah-ad-social-label">Bizi izləyin:</span>
+                    <div class="ah-ad-socials">
+                        <a href="https://www.instagram.com/avto__hisseler.az/" target="_blank" rel="noopener" class="ah-ad-social"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="ah-ad-social"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.tiktok.com/@avto_hisseler.az" target="_blank" rel="noopener" class="ah-ad-social"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/@Avto-hisseler" target="_blank" rel="noopener" class="ah-ad-social"><i class="fab fa-youtube"></i></a>
+                        <a href="https://t.me/avto_hisseler" target="_blank" rel="noopener" class="ah-ad-social"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="https://wa.me/+994552504919" target="_blank" rel="noopener" class="ah-ad-social"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <span class="ah-ad-phone"><i class="fas fa-phone"></i> +994 55 250 49 19</span>
+                </div>
+
+                <!-- Close btn -->
+                <button class="ah-ad-close" id="ahAdClose" aria-label="Reklami bağla">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- NEWS GRID -->
+        <section class="news-section">
+            <!-- ═══ PREMIUM SECTION HEADER ═══ -->
+            <div class="section-header">
+                <div class="section-header-left">
+                    <div class="sh-title-row">
+                        <span class="sh-accent-bar"></span>
+                        <h2 class="section-title" id="sectionTitle">
+                            <span class="section-title-accent"></span>
+                            <span data-i18n="latestStories">Latest Stories</span>
+                        </h2>
+                        <span class="sh-live-badge">
+                            <span class="sh-live-dot"></span>
+                            <span data-i18n="fbLive">LIVE</span>
+                        </span>
+                    </div>
+                    <p class="section-subtitle" data-i18n="sectionSubtitle">Stay informed with our curated coverage</p>
+                </div>
+                <div class="section-header-right">
+                    <div class="section-stats" id="sectionStats">
+                        <div class="stat-chip-premium" id="statTotal">
+                            <i class="fas fa-layer-group"></i>
+                            <span class="stat-chip-num"><b>0</b></span>
+                            <span class="stat-chip-label" data-i18n="fbArticles">articles</span>
+                        </div>
+                    </div>
+                    <div class="view-toggles">
+                        <button class="view-btn active" data-view="grid" aria-label="Grid view">
+                            <i class="fas fa-th-large"></i>
+                        </button>
+                        <button class="view-btn" data-view="list" aria-label="List view">
+                            <i class="fas fa-list"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══ ULTRA PREMIUM FILTER BAR V3 ═══ -->
+            <div class="filter-bar" id="filterBar">
+                <div class="fb-glow"></div>
+                <!-- Top row: Search + Quick Actions -->
+                <div class="fb-top">
+                    <div class="fb-search">
+                        <div class="fb-search-inner">
+                            <i class="fas fa-search fb-search-icon"></i>
+                            <input type="text" class="fb-search-input" id="filterSearchInput" data-i18n-placeholder="filterPlaceholder" placeholder="Search by title, source, keyword..." autocomplete="off">
+                            <button class="fb-search-clear" id="filterSearchClear" type="button">
+                                <i class="fas fa-times"></i>
+                            </button>
+                            <kbd class="fb-search-kbd">⌘K</kbd>
+                        </div>
+                    </div>
+                    <div class="fb-quick-actions">
+                        <div class="fb-sort-wrap" id="fbSortWrap">
+                            <button class="fb-sort-btn" id="fbSortBtn" type="button">
+                                <span class="fb-sort-btn-icon">
+                                    <i class="fas fa-arrow-down-wide-short"></i>
+                                </span>
+                                <span class="fb-sort-btn-text" id="fbSortLabel" data-i18n="sortNewest">Ən Yeni</span>
+                                <span class="fb-sort-btn-chevron">
+                                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 3.5L5 6.5L8 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                            </button>
+                            <div class="fb-sort-dropdown" id="fbSortDropdown">
+                                <div class="fb-sort-dropdown-header">
+                                    <i class="fas fa-sliders"></i>
+                                    <span data-i18n="sortBy">Sırala</span>
+                                </div>
+                                <div class="fb-sort-dropdown-list">
+                                    <button class="fb-sort-option active" data-value="date-desc" type="button">
+                                        <span class="fb-sort-option-icon"><i class="fas fa-clock"></i></span>
+                                        <span class="fb-sort-option-text" data-i18n="sortNewest">Ən Yeni</span>
+                                        <span class="fb-sort-option-check"><i class="fas fa-check"></i></span>
+                                    </button>
+                                    <button class="fb-sort-option" data-value="date-asc" type="button">
+                                        <span class="fb-sort-option-icon"><i class="fas fa-calendar-check"></i></span>
+                                        <span class="fb-sort-option-text" data-i18n="sortOldest">Ən Köhnə</span>
+                                        <span class="fb-sort-option-check"><i class="fas fa-check"></i></span>
+                                    </button>
+                                    <div class="fb-sort-divider"></div>
+                                    <button class="fb-sort-option" data-value="popular" type="button">
+                                        <span class="fb-sort-option-icon hot"><i class="fas fa-fire"></i></span>
+                                        <span class="fb-sort-option-text" data-i18n="sortPopular">Populyar</span>
+                                        <span class="fb-sort-option-check"><i class="fas fa-check"></i></span>
+                                    </button>
+                                    <div class="fb-sort-divider"></div>
+                                    <button class="fb-sort-option" data-value="title-az" type="button">
+                                        <span class="fb-sort-option-icon"><i class="fas fa-arrow-down-a-z"></i></span>
+                                        <span class="fb-sort-option-text" data-i18n="sortTitleAZ">Başlıq A-Z</span>
+                                        <span class="fb-sort-option-check"><i class="fas fa-check"></i></span>
+                                    </button>
+                                    <button class="fb-sort-option" data-value="title-za" type="button">
+                                        <span class="fb-sort-option-icon"><i class="fas fa-arrow-up-z-a"></i></span>
+                                        <span class="fb-sort-option-text" data-i18n="sortTitleZA">Başlıq Z-A</span>
+                                        <span class="fb-sort-option-check"><i class="fas fa-check"></i></span>
+                                    </button>
+                                    <div class="fb-sort-divider"></div>
+                                    <button class="fb-sort-option" data-value="readtime-asc" type="button">
+                                        <span class="fb-sort-option-icon"><i class="fas fa-bolt"></i></span>
+                                        <span class="fb-sort-option-text" data-i18n="sortShortRead">Qısa Oxu</span>
+                                        <span class="fb-sort-option-check"><i class="fas fa-check"></i></span>
+                                    </button>
+                                    <button class="fb-sort-option" data-value="readtime-desc" type="button">
+                                        <span class="fb-sort-option-icon"><i class="fas fa-book-open"></i></span>
+                                        <span class="fb-sort-option-text" data-i18n="sortLongRead">Uzun Oxu</span>
+                                        <span class="fb-sort-option-check"><i class="fas fa-check"></i></span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="fb-reset-btn" id="filterResetBtn" data-i18n-title="filterReset" type="button">
+                            <i class="fas fa-rotate-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Filter chips row -->
+                <div class="fb-chips" id="fbChips">
+                    <div class="fb-chip-group">
+                        <span class="fb-chip-label"><i class="fas fa-calendar-days"></i> <span data-i18n="filterDate">Date</span></span>
+                        <div class="fb-chip-options">
+                            <button class="fb-chip active" data-filter="date" data-value="" data-i18n="filterAll">All</button>
+                            <button class="fb-chip" data-filter="date" data-value="today" data-i18n="filterToday">Today</button>
+                            <button class="fb-chip" data-filter="date" data-value="week" data-i18n="filterWeek">This week</button>
+                            <button class="fb-chip" data-filter="date" data-value="month" data-i18n="filterMonth">This month</button>
+                        </div>
+                    </div>
+                    <div class="fb-divider"></div>
+                    <div class="fb-chip-group">
+                        <span class="fb-chip-label"><i class="fas fa-stopwatch"></i> <span data-i18n="fbReadTime">Read time</span></span>
+                        <div class="fb-chip-options">
+                            <button class="fb-chip active" data-filter="readtime" data-value="" data-i18n="filterAll">All</button>
+                            <button class="fb-chip" data-filter="readtime" data-value="short" data-i18n="fbQuickReads">Quick reads</button>
+                            <button class="fb-chip" data-filter="readtime" data-value="medium" data-i18n="fbMedReads">5-10 min</button>
+                            <button class="fb-chip" data-filter="readtime" data-value="long" data-i18n="fbDeepDives">Deep dives</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active filter tags -->
+                <div class="fb-active-tags" id="filterActiveTags"></div>
+
+                <!-- Results info bar -->
+                <div class="fb-results" id="filterResultsInfo"></div>
+            </div>
+
+            <!-- ═══ NEWS CARDS GRID ═══ -->
+            <div class="news-grid" id="newsGrid">
+                <!-- Cards injected by JS -->
+            </div>
+
+            <!-- ═══ ULTRA PREMIUM PAGINATION V3 ═══ -->
+            <div class="pagination-wrap" id="paginationWrap">
+                <div class="pg-top-bar">
+                    <div class="pg-info" id="paginationInfo">
+                        <i class="fas fa-layer-group"></i>
+                        <span class="pg-info-text"></span>
+                    </div>
+                    <div class="pg-per-page">
+                        <label data-i18n="paginationPerPage">Hər səhifədə:</label>
+                        <div class="pg-per-page-select-wrap">
+                            <select class="pagination-per-page-select" id="paginationPerPage">
+                                <option value="6">6</option>
+                                <option value="9" selected>9</option>
+                                <option value="12">12</option>
+                                <option value="18">18</option>
+                                <option value="24">24</option>
+                            </select>
+                            <i class="fas fa-chevron-down pg-select-arrow"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="pg-controls" id="paginationControls">
+                    <button class="pg-btn pg-prev" id="paginationPrev" disabled>
+                        <i class="fas fa-arrow-left"></i>
+                        <span data-i18n="paginationPrev">Əvvəlki</span>
+                    </button>
+                    <div class="pg-pages" id="paginationPages"></div>
+                    <button class="pg-btn pg-next" id="paginationNext">
+                        <span data-i18n="paginationNext">Növbəti</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="pg-progress-bar">
+                    <div class="pg-progress-track">
+                        <div class="pg-progress-fill" id="pgProgressFill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══ PREMIUM LOAD MORE V3 ═══ -->
+            <div class="load-more-wrap" id="loadMoreWrap">
+                <div class="lm-divider">
+                    <span class="lm-divider-line"></span>
+                    <span class="lm-divider-dot"></span>
+                    <span class="lm-divider-line"></span>
+                </div>
+                <div class="lm-stats">
+                    <div class="lm-stat">
+                        <span class="lm-stat-number" id="lmStatLoaded">0</span>
+                        <span class="lm-stat-label" data-i18n="lmLoaded">Yükləndi</span>
+                    </div>
+                    <span class="lm-stat-separator"></span>
+                    <div class="lm-stat">
+                        <span class="lm-stat-number" id="lmStatPage">1</span>
+                        <span class="lm-stat-label" data-i18n="lmPage">Səhifə</span>
+                    </div>
+                    <span class="lm-stat-separator"></span>
+                    <div class="lm-stat">
+                        <span class="lm-stat-number" id="lmStatApi">0</span>
+                        <span class="lm-stat-label">API</span>
+                    </div>
+                </div>
+                <div class="lm-progress">
+                    <div class="lm-progress-track">
+                        <div class="lm-progress-fill" id="lmProgressFill">
+                            <span class="lm-progress-glow"></span>
+                        </div>
+                    </div>
+                    <span class="lm-progress-pct" id="lmProgressPct">0%</span>
+                </div>
+                <button class="lm-btn" id="loadMoreBtn" type="button">
+                    <span class="lm-btn-bg"></span>
+                    <span class="lm-btn-content">
+                        <span class="lm-btn-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </span>
+                        <span class="lm-btn-text" data-i18n="loadMoreBtn">Daha Çox Xəbər Yüklə</span>
+                        <span class="lm-btn-arrow">
+                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                <path d="M7 1v12M1 7l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </span>
+                    <span class="lm-btn-loader">
+                        <span class="lm-spinner"></span>
+                        <span data-i18n="loadingMore">Yüklənir...</span>
+                    </span>
+                </button>
+                <div class="lm-sentinel" id="lmSentinel"></div>
+            </div>
+        </section>
+
+        <!-- TRENDING SIDEBAR SECTION -->
+        <section class="trending-section">
+            <div class="trending-grid">
+                <div class="trending-main">
+                    <div class="section-header">
+                        <h2 class="section-title">
+                            <span class="section-title-accent"></span>
+                            <span data-i18n="editorsPicks">Editor's Picks</span>
+                        </h2>
+                    </div>
+                    <div class="editors-picks" id="editorsPicks"></div>
+                </div>
+                <aside class="trending-sidebar">
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-fire"></i> <span data-i18n="trendingNow">Trending Now</span>
+                        </h3>
+                        <div class="trending-list" id="trendingList"></div>
+                    </div>
+
+                    <div class="sidebar-widget newsletter-widget">
+                        <div class="newsletter-icon">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <h3 class="widget-title" data-i18n="stayUpdated">Stay Updated</h3>
+                        <p class="newsletter-desc" data-i18n="newsletterDesc">Get the best stories delivered to your inbox every morning.</p>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <input type="email" data-i18n-placeholder="newsletterPlaceholder" placeholder="Your email address" required>
+                            <button type="submit">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- NEWS GRID continues with load more -->
+        <section class="news-section news-section-extra" id="newsSection2">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="section-title-accent"></span>
+                    <span data-i18n="moreStories">More Stories For You</span>
+                </h2>
+            </div>
+            <div class="news-grid news-grid-extra" id="newsGridExtra">
+                <!-- Extra cards injected by JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ARTICLE DETAILS PAGE -->
+    <div class="article-modal article-details-page" id="articleModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content details-page-content">
+            <div class="details-page-header">
+                <button class="details-back-btn" id="detailsBackBtn">
+                    <i class="fas fa-arrow-left"></i> <span data-i18n="goBack">Geri qayıt</span>
+                </button>
+                <div class="details-breadcrumb" id="detailsBreadcrumb">
+                    <span class="breadcrumb-item"><i class="fas fa-home"></i> <span data-i18n="homePage">Ana Səhifə</span></span>
+                    <i class="fas fa-chevron-right breadcrumb-sep"></i>
+                    <span class="breadcrumb-item breadcrumb-category" id="breadcrumbCategory" data-i18n="newsLabel">Xəbərlər</span>
+                    <i class="fas fa-chevron-right breadcrumb-sep"></i>
+                    <span class="breadcrumb-item breadcrumb-current" id="breadcrumbCurrent" data-i18n="articleLabel">Məqalə</span>
+                </div>
+                <button class="modal-close details-close-btn" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body details-page-body" id="modalBody"></div>
+            <div class="details-related-section" id="detailsRelated">
+                <h3 class="details-related-title"><i class="fas fa-newspaper"></i> <span data-i18n="relatedNews">Oxşar Xəbərlər</span></h3>
+                <div class="details-related-grid" id="detailsRelatedGrid"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUBSCRIBE MODAL -->
+    <div class="subscribe-modal" id="subscribeModal">
+        <div class="subscribe-backdrop" id="subscribeBackdrop"></div>
+        <div class="subscribe-content">
+            <button class="subscribe-close" id="subscribeClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="subscribe-icon-wrap">
+                <i class="fas fa-newspaper"></i>
+            </div>
+            <h2 data-i18n="subscribeTitle">Subscribe to The Aghdam Times</h2>
+            <p data-i18n="subscribeDesc">Join thousands of readers who trust us for their daily news.</p>
+            <form class="subscribe-form" id="subscribeForm">
+                <input type="text" data-i18n-placeholder="subscribeName" placeholder="Full Name" required>
+                <input type="email" data-i18n-placeholder="subscribeEmail" placeholder="Email Address" required>
+                <button type="submit" class="btn-subscribe-submit">
+                    <span data-i18n="subscribeStart">Start Free Trial</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+            <div class="subscribe-features">
+                <span><i class="fas fa-check"></i> <span data-i18n="subscribeFeature1">Unlimited articles</span></span>
+                <span><i class="fas fa-check"></i> <span data-i18n="subscribeFeature2">Ad-free experience</span></span>
+                <span><i class="fas fa-check"></i> <span data-i18n="subscribeFeature3">Daily newsletter</span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- TOAST NOTIFICATIONS -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         ULTIMATE PREMIUM AI CHAT — World's Best Support Widget
+         ═══════════════════════════════════════════════════════════════ -->
+    <div class="cw" id="chatWidget">
+        <!-- Floating Toggle -->
+        <button class="cw-fab" id="chatToggle" aria-label="Chat">
+            <span class="cw-fab-pulse"></span>
+            <span class="cw-fab-icon" id="cwFabIcon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    <line x1="9" y1="10" x2="9.01" y2="10"/>
+                    <line x1="12" y1="10" x2="12.01" y2="10"/>
+                    <line x1="15" y1="10" x2="15.01" y2="10"/>
+                </svg>
+            </span>
+            <span class="cw-fab-close" id="cwFabClose">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                    <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </span>
+            <span class="cw-fab-badge" id="cwBadge">1</span>
+            <span class="cw-fab-tooltip">Bizə yazın ✨</span>
+        </button>
+
+        <!-- Chat Window -->
+        <div class="cw-window" id="chatWindow">
+            <!-- Header -->
+            <div class="cw-header">
+                <div class="cw-header-bg"></div>
+                <div class="cw-header-inner">
+                    <div class="cw-header-left">
+                        <div class="cw-avatar">
+                            <div class="cw-avatar-img">AT</div>
+                            <span class="cw-avatar-status"></span>
+                        </div>
+                        <div class="cw-header-info">
+                            <span class="cw-header-name" data-i18n="chatTitle">Aghdam Times Dəstək</span>
+                            <span class="cw-header-meta">
+                                <span class="cw-status-indicator"></span>
+                                <span>Online</span>
+                                <span class="cw-meta-dot">·</span>
+                                <span>Cavab: ~1 dəq</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="cw-header-actions">
+                        <button class="cw-ha-btn" id="cwSoundBtn" title="Səs">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" class="cw-sound-wave"/>
+                                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" class="cw-sound-wave"/>
+                            </svg>
+                        </button>
+                        <button class="cw-ha-btn" id="cwMinBtn" title="Kiçilt">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Body -->
+            <div class="cw-body" id="chatMessages">
+                <!-- Welcome Card -->
+                <div class="cw-welcome" id="cwWelcome">
+                    <div class="cw-welcome-emoji">👋</div>
+                    <h3 class="cw-welcome-title">Xoş gəlmisiniz!</h3>
+                    <p class="cw-welcome-desc" data-i18n="chatWelcome">The Aghdam Times AI köməkçisi ilə söhbətə başlayın. Sizə necə kömək edə bilərəm?</p>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="cw-actions" id="chatQuickReplies">
+                    <button class="cw-action" data-msg-key="chatSubMsg">
+                        <span class="cw-action-icon">📰</span>
+                        <span class="cw-action-text">
+                            <span class="cw-action-label" data-i18n="chatSubscription">Abunəlik</span>
+                            <span class="cw-action-hint">Planlar və qiymətlər</span>
+                        </span>
+                        <svg class="cw-action-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                    <button class="cw-action" data-msg-key="chatAdMsg">
+                        <span class="cw-action-icon">📢</span>
+                        <span class="cw-action-text">
+                            <span class="cw-action-label" data-i18n="chatAd">Reklam</span>
+                            <span class="cw-action-hint">Reklam yerləşdirmə</span>
+                        </span>
+                        <svg class="cw-action-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                    <button class="cw-action" data-msg-key="chatProblemMsg">
+                        <span class="cw-action-icon">🔧</span>
+                        <span class="cw-action-text">
+                            <span class="cw-action-label" data-i18n="chatProblem">Problem</span>
+                            <span class="cw-action-hint">Texniki dəstək</span>
+                        </span>
+                        <svg class="cw-action-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                    <button class="cw-action" data-msg-key="chatContactMsg">
+                        <span class="cw-action-icon">📞</span>
+                        <span class="cw-action-text">
+                            <span class="cw-action-label" data-i18n="chatContact">Əlaqə</span>
+                            <span class="cw-action-hint">Bizimlə əlaqə saxlayın</span>
+                        </span>
+                        <svg class="cw-action-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Emoji Picker -->
+            <div class="cw-emoji-panel" id="cwEmojiPanel">
+                <div class="cw-emoji-head">
+                    <div class="cw-emoji-search-wrap">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                        <input type="text" placeholder="Emoji axtar..." id="cwEmojiSearch" autocomplete="off">
+                    </div>
+                    <div class="cw-emoji-tabs" id="cwEmojiCats">
+                        <button class="cw-etab active" data-cat="smileys" title="Smiley">😊</button>
+                        <button class="cw-etab" data-cat="gestures" title="Jestlər">👋</button>
+                        <button class="cw-etab" data-cat="hearts" title="Ürəklər">❤️</button>
+                        <button class="cw-etab" data-cat="objects" title="Obyektlər">⭐</button>
+                        <button class="cw-etab" data-cat="flags" title="Bayraqlar">🏳️</button>
+                    </div>
+                </div>
+                <div class="cw-emoji-grid" id="cwEmojiGrid"></div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="cw-input-area">
+                <div class="cw-input-row">
+                    <button class="cw-input-btn" id="cwEmojiBtn" title="Emoji">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </button>
+                    <input type="text" class="cw-input" id="chatInput" data-i18n-placeholder="chatPlaceholder" placeholder="Mesajınızı yazın..." autocomplete="off">
+                    <button class="cw-input-btn" id="cwAttachBtn" title="Fayl əlavə et">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+                        </svg>
+                    </button>
+                    <button class="cw-send-btn" id="chatSend" aria-label="Göndər">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"/>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER MODAL -->
+    <div class="footer-modal" id="footerModal">
+        <div class="footer-modal-overlay" onclick="closeFooterModal()"></div>
+        <div class="footer-modal-content">
+            <button class="footer-modal-close" onclick="closeFooterModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="footer-modal-header">
+                <div class="footer-modal-icon" id="footerModalIcon">
+                    <i class="fas fa-info-circle"></i>
+                </div>
+                <h2 class="footer-modal-title" id="footerModalTitle">Title</h2>
+            </div>
+            <div class="footer-modal-body" id="footerModalBody">
+                <!-- Content dynamically inserted -->
+            </div>
+            <div class="footer-modal-footer">
+                <div class="footer-modal-contact">
+                    <div class="footer-modal-contact-item">
+                        <i class="fas fa-user"></i>
+                        <span>Karim Karimov</span>
+                    </div>
+                    <div class="footer-modal-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+994771778981">+994 77 177 89 81</a>
+                    </div>
+                    <div class="footer-modal-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@aghdamtimes.az">info@aghdamtimes.az</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-main">The Aghdam Times</div>
+                        <div class="footer-logo-tag">Est. 2024</div>
+                    </div>
+                    <p class="footer-desc" data-i18n="footerDesc">Delivering trusted journalism from the heart of Azerbaijan to the world. Independent, fearless, and dedicated to truth.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/karimellize/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading" data-i18n="footerSections">Sections</h4>
+                    <a href="#" class="footer-link" data-i18n="footerWorld">World</a>
+                    <a href="#" class="footer-link" data-i18n="footerBusiness">Business</a>
+                    <a href="#" class="footer-link" data-i18n="footerTech">Technology</a>
+                    <a href="#" class="footer-link" data-i18n="footerScience">Science</a>
+                    <a href="#" class="footer-link" data-i18n="footerSports">Sports</a>
+                    <a href="#" class="footer-link" data-i18n="footerCulture">Culture</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading" data-i18n="footerCompany">Company</h4>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('about')" data-i18n="footerAbout">About Us</a>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('careers')" data-i18n="footerCareers">Careers</a>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('advertise')" data-i18n="footerAdvertise">Advertise</a>
+                    <a href="tel:+994771778981" class="footer-link" data-i18n="footerContact">Contact</a>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('ethics')" data-i18n="footerEthics">Ethics Policy</a>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('corrections')" data-i18n="footerCorrections">Corrections</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading" data-i18n="footerLegal">Legal</h4>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('terms')" data-i18n="footerTerms">Terms of Service</a>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('privacy')" data-i18n="footerPrivacy">Privacy Policy</a>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('cookies')" data-i18n="footerCookies">Cookie Policy</a>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('accessibility')" data-i18n="footerAccessibility">Accessibility</a>
+                    <a href="javascript:void(0)" class="footer-link" onclick="showFooterModal('rss')" data-i18n="footerRSS">RSS Feeds</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p><span data-i18n="footerCopyright">© 2024 The Aghdam Times. All rights reserved. Built in Azerbaijan</span> <i class="fas fa-heart" style="color: var(--accent);"></i> <span data-i18n="footerBuiltWith">with love.</span></p>
+        </div>
+    </footer>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
